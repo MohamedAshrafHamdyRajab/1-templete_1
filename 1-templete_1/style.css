@@ -1,0 +1,607 @@
+ /*start of rules */
+.slider
+{
+	width:100%;
+	height:500px;
+	background-image:url(images/main.jpg);
+	background-size:cover;
+}
+.slider .main_p
+{
+	width:50%;
+	margin:auto;
+	text-align:center;
+	position:relative;
+	top:30%;
+	color:#fdfdfb;
+	font-weight:bold;
+	font-size:26px;
+}
+.slider .main_button button
+{
+	
+	width:140px;
+	height:40px;
+	position:relative;
+	top:230px;
+	left:600px;
+	background-color:transparent;
+	border:2px solid white;
+	color:white;
+	font-weight:bold;
+}
+/* end of slider */
+/* start of navbar */
+.navbar
+{
+	height:50px;
+	width:100%;
+	margin-right:0px;
+	background-color:#252f31;
+}
+.header
+{
+	margin:0 auto;
+	width:60%;
+	text-align:center;
+	color:white;
+	height:100%;
+	background-color:#252f31;
+}
+.header ul li div
+{
+	display:inline;
+	margin-left:4px;
+}
+.navbar .header ul li .focal
+{
+	float:left;
+}
+.navbar .header
+{
+	overflow:hidden;
+}
+.navbar .header ul 
+{
+	list-style-type:none;
+}
+.navbar .header ul li .focal span
+{
+	color:blue;
+	margin-top:10px;
+}
+.navbar .header ul li
+{
+	display:inline;
+}
+/* end of navbar */
+/* start of the features */
+.features
+{
+	background-color:#FFFDF3;
+}
+.features .container
+{
+	width:60%;
+	height:250px;
+	position:relative;
+	margin:auto;
+	background-color:#ffffff;
+	margin-top:20px;
+}
+.features .container div
+{
+	display:inline;
+	position:absolute;
+}
+.features .container h2
+{
+	color:#4f6161;
+}
+.features .container p
+{
+	color:#4f6161;
+}
+.features .container .fet1
+{
+	width:30%;
+	left:0px;
+	top:2px;
+	height:100%;
+}
+.features .container .fet2
+{
+	width:30%;	
+	right:35%;
+	top:2px;
+	height:100%;
+}
+.features .container .fet3
+{
+	width:30%;
+	right:0px;
+	top:2px;
+	height:100%;
+}
+/* end of the features */
+/* start of the information */
+.information
+{
+	margin-top:0px;
+	width:100%;
+	height:650px;
+	background-color:#f2f2f2;
+}
+.information img
+{
+	width:40%;
+	height:100%;
+	float:left;
+}
+.information #about_me1 
+{
+	margin-top:40px;
+	padding:10px;
+	margin-left:50%;
+	margin-right:120px;
+}
+.information #about_me1 h2
+{
+	color:#495153;
+}
+.information #about_me1 p
+{
+	color:#4f6161;
+}
+.information .about_me2
+{
+	position:relative;
+	overflow:visible;
+	height:55%;
+	margin-right:10px;
+	margin-top:10px;
+	margin-left:55%;
+}
+.information .about_me2 h4
+{
+	color:#495153;
+}
+.information .about_me2 p
+{
+	color:#4f6161;
+}
+/* end of the information */
+/* start of the skills */
+.skills
+{
+	height:450px;
+	width:100%;
+	background-color:#FFFDF3;
+}
+.skills .p_skills
+{
+	margin:auto;
+	width:80%;
+	height:350px;
+	padding:20px;
+	margin-left:15%;
+	position:relative;
+}
+.skills .p_skills h2
+{
+	color:#4f6161;
+}
+.skills .p_skills .skills_pa
+{
+	color:#4f6161;
+	font-size:15px;
+	width:30%;
+}
+.skills .p_skills button
+{
+	width:140px;
+	height:40px;
+	margin-top:10px;
+	color:green;
+	font-size:15px;
+	background-color:transparent;
+	border:green 2px solid;
+}
+.skills .p_skills .color 
+{
+	position:absolute;
+	top:40px;
+	right:250px;
+	height:300px;
+	width:300px;
+	float:right;
+}
+.skills .p_skills .color p
+{
+	color:#4f6161;
+}
+.skills .p_skills .color progress
+{
+	border-radius:0px;
+	height:20px;
+	width:300px;
+}
+.skills .p_skills .color progress .a
+{
+	float:right;
+	top:20px;
+}
+.skills .p_skills .color progress .b
+{
+	float:right;
+	left:20px;
+	top:80px;
+}
+.skills .p_skills .color progress #c
+{
+	clear:right;
+}
+/* end of the skills */
+/* start of the resume */
+.resume
+{
+	position: relative;
+	background-color:#f2f2f2;
+	height:250px;
+	margin:0px;
+}
+.resume_content
+{
+	width:50%;
+	margin:auto;
+	padding:30px;
+	text-align:center;
+}
+.resume_content h2
+{
+	color:#6f7575;
+}
+.resume_content p
+{
+	color:#4f6161;
+}
+.resume_content button
+{
+	width:180px;
+	height:40px;
+	margin-top:10px;
+	color:green;
+	font-size:15px;
+	border:2px green solid;
+	background-color:transparent;
+}
+/* end of the resume */
+/* start of the education */
+.all_education
+{
+	background-color:#FFFDF3;
+	width:100%;
+	height:600px;
+	position:relative;
+}
+.all_education h3
+{
+	color:#4f6161;
+}
+.all_education .education 
+{
+	width:30%;
+	height:200px;
+	margin-left:10%;
+	float:left;
+	margin-top:50px;
+	text-align:center;
+}
+.all_education .education h2
+{
+	float:left;
+	padding:10px;
+	color:#4f6161;
+}
+.all_education .education p
+{
+	padding:10px;
+	clear:left;
+	color:#4f6161;
+}
+.all_education .education_one
+{
+	position:absolute;
+	width:30%;
+	right:15%;
+	top:14%;
+}
+.all_education .education_two
+{
+	clear:right;
+	margin-left:30px;
+	position:absolute;
+	width:30%;
+	top:50%;
+	right:15%;
+}
+.all_education .education_one div
+{
+	width:60px;
+	color:white;
+	font-size:15px;
+	padding:2px 3px;
+	background-color:green;
+}
+.all_education .education_two div
+{
+	width:60px;
+	color:white;
+	font-size:15px;
+	padding:2px 3px;
+	border:2px green solid;
+	background-color:green;
+}
+/* end of the education */
+/* start of work experience */
+.all_work
+{
+	width:100%;
+	height:800px;
+	position:relative;
+}
+.all_work h3
+{
+	color:#4f6161;
+}
+.all_work .work 
+{
+	width:30%;
+	height:200px;
+	margin-left:10%;
+	float:left;
+	margin-top:50px;
+	text-align:center;
+}
+.all_work .work h2
+{
+	color:#4f6161;
+	padding:20px;
+	float:left;
+}
+.all_work .work p
+{
+	color:#4f6161;
+	clear:left;
+}
+.all_work .work_one
+{
+	position:absolute;
+	width:30%;
+	right:15%;
+	top:12%;
+}
+.all_work .work_one p
+{
+	color:#4f6161;
+}
+.all_work .work_two
+{
+	clear:right;
+	margin-left:30px;
+	position:absolute;
+	width:30%;
+	right:15%;
+	top:39%;
+}
+.all_work .work_two p
+{
+	color:#4f6161;
+}
+.all_work .work_three
+{
+	clear:right;
+	margin-left:30px;
+	position:absolute;
+	width:30%;
+	top:66%;
+	right:15%;
+}
+.all_work .work_three p
+{
+	color:#4f6161;
+}
+.all_work .work_one div
+{
+	width:60px;
+	color:white;
+	font-size:15px;
+	padding:2px 3px;
+	border:2px green solid;
+	background-color:green;
+}
+.all_work .work_two div
+{
+	width:60px;
+	color:white;
+	font-size:15px;
+	padding:2px 3px;
+	border:2px green solid;
+	background-color:green;
+}
+.all_work .work_three div
+{
+	width:60px;
+	color:white;
+	font-size:15px;
+	padding:2px 3px;
+	border:2px green solid;
+	background-color:green;
+}
+/* end of work experience */
+/* start of john stone */
+.john
+{
+	width:100%;
+	height:250px;
+	background-color:#f2f2f2;
+}
+.john .john_content
+{
+	width:90%;
+	margin:auto;
+	text-align:center;
+	padding:35px;
+}
+.john .john_content h3
+{
+	color:#4f6161;
+}
+.john .john_content p
+{
+	color:#4f6161;
+	font-weight:bold;
+}
+/* end of john stone */
+/* start of the photos */
+.photos
+{
+	width:100%;
+	height:1000px;
+	background-color:#FFFDF3;
+}
+.photos .photos_heading
+{
+	width:70%;
+	height:10%;
+	margin:auto;
+	padding:20px;
+	text-align:center;
+}
+.photos .photos_heading h2
+{
+	color:#4f6161;
+}
+.photos .photos_heading p
+{
+	color:#4f6161;
+}
+.photos .photos_pictures
+{
+	width:80%;
+	height:80%;
+	margin:auto;
+	padding:10px;
+}
+.photos .photos_pictures img
+{
+	width:30%;
+	height:30%;
+	margin-left:25px;
+	margin-top:25px;
+}
+/* end of the photos */
+/* start of the end */
+.end
+{
+	width:100%;
+	height:600px;
+	background-color:#252f31;
+}
+.end .contact_me
+{
+	width:50%;
+	height:50%;
+	float:left;
+	padding-top:10px;
+}
+.end .contact_me h2 
+{
+	padding-left:20%;
+	color:#eff4f6;
+}
+.end .contact_me h2
+{
+	padding-top:15px;
+	padding-bottom:10px;
+}
+.end .contact_me p
+{
+	padding-left:20%;
+	color:#4f6161;
+}
+.end .contact_me p span
+{
+	color:#eff4f6;
+}
+.end .tools
+{
+	width:48%;
+	height:90%;
+	float:right;
+	margin-top:3%;
+}
+.end .tools input , textarea
+{
+	background-color:#4b5557;
+}
+.end .tools *
+{
+	position:relative;
+}
+.end .tools button
+{
+	right:39.5%;
+	top:43%;
+	background-color:#191e22;
+	color:#edf3f3;
+	width:140px;
+	height:40px;
+}
+/* end of the end */
+/* start of the last */
+.last
+{
+	width:100%;
+	background-color:#191e22;
+}
+.last .p
+{
+	width:50%;
+	margin-left:24.25%;
+	padding:10px;
+	text-align:center;
+}
+.last .p p
+{
+	padding:10px;
+}
+.last .divs
+{
+	width:50%;
+	height:100px;
+	margin:auto;
+}
+.last .divs div
+{
+	position:relative;
+	left:34%;
+	padding:7px;
+	text-align:center;
+	display:inline-block;
+	width:20px;
+	height:20px;
+	border-radius:50%;
+	background-color:#4c5658;
+}
+.last .divs div span
+{
+	position:relative;
+	bottom:13%;
+	font-weight:bold;
+	font-size:20px;
+	color:#191e22;
+}
+/* end of the last */
+/* end of rules */
+										      /* THANK TO ALLAH */
